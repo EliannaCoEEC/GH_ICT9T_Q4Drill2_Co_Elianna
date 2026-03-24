@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Drill 2</title>
+      <link rel="stylesheet" href="style.css">
+      
+</head>
+<body>
+    <div class="box align-items-center" role="region" aria-label="Text box" style="text-align:center;">
+         <h1 style="text-align: center; color: crimson;">Heat Index Checker</h1>
+         <p onclick="show_inst()">*Note:</p>
+         <div id="show"></div>
+        <form>
+        <h3 style="color:rgb(255, 217, 0)">Degree in °C</h3>
+        <input type="number" id="temperature" placeholder="input degree value" style="margin-right: 10px;">
+        <h3 style="color: rgb(255, 217, 0)">Humidity in %</h3>
+        <input type="number" id="humidity" placeholder="input percentage value" style="margin-right: 10px;"><br><br>
+        <input type="button" onclick="compute_heatindex()" value="Check">
+    </form></div>
+    <div id="display" style="color: red; text-align: center;"></div>
+    <script src="main.js"></script>
+</body>
+</html>
